@@ -9,6 +9,7 @@ int main()
     {
         for (j = 0; j < c; j++)
         {
+            printf("Element [%d][%d]: ", i + 1, j + 1);
             scanf("%d", &a[i][j]);
         }
     }
@@ -17,6 +18,7 @@ int main()
     {
         for (j = 0; j < c; j++)
         {
+            printf("Element [%d][%d]: ", i + 1, j + 1);
             scanf("%d", &b[i][j]);
         }
     }
