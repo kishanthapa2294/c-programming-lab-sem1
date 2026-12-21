@@ -10,7 +10,7 @@ int main()
 
     if (m <= 0 || n <= 0)
     {
-        printf("Invalid size. Rows and columns must be between 1 and 10.\n");
+        printf("Invalid size of Rows and columns.\n");
         return 1;
     }
 
