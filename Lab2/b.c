@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include <conio.h>
 int main()
 {
     char name[25]; // character array to store upto 25 characters
